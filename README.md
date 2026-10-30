@@ -38,6 +38,21 @@ paper https://ieeexplore.ieee.org/document/11396965
 
 code https://github.com/UESTC-nnLab/TIPP
 
+### 8. Probing Deep into Temporal Profile Makes the Infrared Small Target Detector Much Better [TPAMI 26]
+paper https://ieeexplore.ieee.org/abstract/document/11479915
+
+code https://github.com/TinaLRJ/DeepPro
+
+### 9. MIST: A Benchmark and Baseline for Multi-frame Infrared Small Target Detection in Complex Motion [TIP 26]
+paper https://ieeexplore.ieee.org/document/11511399
+
+code https://github.com/ShuCvlab/MIST
+
+### 10. PTS-Net: A Pseudo Time Surface Network for Extremely Weak Infrared Small Moving Target Detection [TCSVT 26]
+paper https://ieeexplore.ieee.org/document/11701595
+
+code https://github.com/MYQHY/PTS-Net
+
 ## SIRSTD
 ### 1. SP-KAN: Sparse-sine Perception Kolmogorov–Arnold Networks for Infrared Small Target Detection
 paper https://www.sciencedirect.com/science/article/abs/pii/S0924271626000705
