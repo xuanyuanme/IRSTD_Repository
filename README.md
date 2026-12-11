@@ -24,7 +24,7 @@ paper https://ieeexplore.ieee.org/document/11474969
 code https://github.com/zhengshuchen/SAMamba
 
 ### Motion-Aligned Spatiotemporal State-Aware Network for Infrared Small Target Detection [TGRS 26]
-paper https://xplorestaging.ieee.org/document/11793721
+paper https://ieeexplore.ieee.org/document/11793721
 
 code https://github.com/TianyinLin/MASS
 
