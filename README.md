@@ -3,6 +3,31 @@ Repository of IRSTD
 
 # 2026 paper with code
 ## MIRSTD
+### PhyIRSTD: A Dynamic Temporal Aggregation Segment Anything Model for Moving Infrared Small Target Detection [TCSVT 26]
+paper https://ieeexplore.ieee.org/abstract/document/11733866
+
+code https://github.com/jzw0707/PhyIRSTD
+
+### Learning From Target-Like Candidates: Motion Prototype Reasoning for Moving Infrared Small Target Detection [TGRS 26]
+paper https://ieeexplore.ieee.org/document/11683276
+
+code https://github.com/williamool/MPR-Net
+
+### MFCDet: Multi-frame Cluster Infrared Small Target Detection with Temporal Memory Bank and Semantic Graph Modeling [TCSVT 26]
+paper https://ieeexplore.ieee.org/abstract/document/11711213
+
+code https://github.com/wangtuntun/MCIRSTD
+
+### SAMamba: Stream Alignment Mamba for Motion Infrared Small Target Detection [TCSVT 26]
+paper https://ieeexplore.ieee.org/document/11474969
+
+code https://github.com/zhengshuchen/SAMamba
+
+### Motion-Aligned Spatiotemporal State-Aware Network for Infrared Small Target Detection [TGRS 26]
+paper https://xplorestaging.ieee.org/document/11793721
+
+code https://github.com/TianyinLin/MASS
+
 ### Probing Deep into Temporal Profile Makes the Infrared Small Target Detector Much Better [TPAMI 26]
 paper https://ieeexplore.ieee.org/abstract/document/11479915
 
